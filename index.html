@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naser Ahmed | Senior Flutter Engineer</title>
-<meta name="description" content="Naser Ahmed, senior Flutter engineer in Egypt. Offline-first POS, field sales, HR and AI-powered mobile apps. Open to full-time, remote and contract roles.">
+<title>Naser Ahmed | Senior Flutter Developer and Full Stack Engineer</title>
+<meta name="description" content="Naser Ahmed, senior Flutter developer in Giza, Egypt, with 8 years of Flutter and Dart in production. Offline-first POS, field sales, HR and AI-powered apps, plus websites and WordPress. Available immediately for remote work worldwide.">
 <meta name="theme-color" content="#f6e7c8">
-<meta property="og:title" content="Naser Ahmed | Senior Flutter Engineer">
-<meta property="og:description" content="I build mobile apps that keep working when the connection doesn't.">
+<meta property="og:title" content="Naser Ahmed | Senior Flutter Developer and Full Stack Engineer">
+<meta property="og:description" content="I build apps and websites that keep working when the connection doesn't.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nram1234.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6b4a'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' font-family='Georgia' fill='%23fff7e6'%3EN%3C/text%3E%3C/svg%3E">
@@ -34,7 +34,7 @@ nav a.cta{background:var(--coral);color:#fff}
 /* hero */
 .hero{padding:84px 0 70px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:34px;align-items:center}
-.kicker{font-family:var(--hand);font-size:1.8rem;color:var(--coral);font-weight:700;transform:rotate(-2deg);display:inline-block}
+.kicker{white-space:nowrap;font-family:var(--hand);font-size:1.8rem;color:var(--coral);font-weight:700;transform:rotate(-2deg);display:inline-block}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.3vw,3.6rem);line-height:1.06;letter-spacing:-.01em}
 h1 em{font-style:normal;background:linear-gradient(transparent 60%,var(--sun) 60%);padding:0 .1em}
 .intro{margin-top:16px;font-size:clamp(1rem,1.5vw,1.15rem);max-width:30em}
@@ -206,6 +206,31 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
  .sticker{font-size:1rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* seasons + time dial */
+.pill{transition:transform .12s}
+.hint{bottom:calc(3.5% + 56px)}
+@keyframes petalfall{0%{transform:translate(0,-40px) rotate(0);opacity:0}12%{opacity:1}100%{transform:translate(-46px,430px) rotate(230deg);opacity:0}}
+@keyframes leaffall{0%{transform:translate(0,-50px) rotate(0);opacity:0}10%{opacity:1}100%{transform:translate(-74px,440px) rotate(330deg);opacity:0}}
+@keyframes birdfly{0%{transform:translate(-70px,0)}100%{transform:translate(680px,-16px)}}
+@keyframes shim{50%{transform:translateX(12px);opacity:.12}}
+.petal,.leaf{transform-box:fill-box;transform-origin:center;animation-iteration-count:infinite;animation-timing-function:linear}
+.bird{transform-box:fill-box;animation:birdfly linear infinite}
+.shim{transform-box:fill-box;animation:shim 5.5s ease-in-out infinite}
+.yeardial{grid-column:2;margin-top:16px;background:var(--paper2);border:2.5px solid var(--ink);border-radius:18px;box-shadow:3px 4px 0 var(--ink);padding:12px 14px 10px;display:grid;gap:9px}
+.yeardial[hidden]{display:none}
+.yd-cap{font-family:var(--hand);font-size:1.15rem;color:var(--coral);transform:rotate(-1.4deg);display:block;margin-bottom:2px}
+.yd-row{display:grid;grid-template-columns:46px minmax(0,1fr) 74px;align-items:center;gap:10px}
+.yd-row label{font-family:var(--hand);font-size:1.02rem}
+.yd-row output{text-align:right;font:600 .8rem var(--sans);font-variant-numeric:tabular-nums}
+.yd-row input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;background:transparent;cursor:pointer;margin:0}
+.yd-row input[type=range]::-webkit-slider-runnable-track{height:8px;border:2.5px solid var(--ink);border-radius:99px;background:#fff}
+.yd-row input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-8px;border:2.5px solid var(--ink);border-radius:50%;background:var(--coral);box-shadow:1px 2px 0 var(--ink)}
+.yd-row input[type=range]::-moz-range-track{height:8px;border:2.5px solid var(--ink);border-radius:99px;background:#fff}
+.yd-row input[type=range]::-moz-range-thumb{width:14px;height:14px;border:2.5px solid var(--ink);border-radius:50%;background:var(--coral)}
+.yd-row input[type=range]:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:99px}
+.yd-play{justify-self:start;margin-top:2px;font:600 .8rem var(--sans);padding:5px 14px;border:2.5px solid var(--ink);border-radius:999px;background:var(--sun);cursor:pointer;box-shadow:2px 3px 0 var(--ink)}
+.yd-play:hover{background:var(--coral);color:#fff}
+@media(max-width:820px){.yeardial{grid-column:1;margin-top:12px}.yd-row{grid-template-columns:42px minmax(0,1fr) 66px}}
 </style>
 </head>
 <body>
@@ -220,14 +245,14 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
 <header class="hero" id="top"><div class="wrap hero-grid">
 <div>
 <span class="kicker">hi, I'm Naser</span>
-<h1>I build mobile apps that <em>keep working</em> when the connection doesn't.</h1>
-<p class="intro">Senior Flutter engineer in Egypt. Point of sale, field sales, HR and AI features for businesses that can't stop for a bad signal.</p>
+<h1>I build apps that <em>keep working</em> when the connection doesn't.</h1>
+<p class="intro">Senior Flutter Developer and Full Stack Engineer in Giza, Egypt, with 8 years of Flutter and Dart in production. Offline-first point of sale, field sales, HR and government-service apps, plus the websites and WordPress sites around them.</p>
 <div class="hero-links"><a class="btn main" href="#contact">Let's talk</a><a class="btn" href="#work">See my work</a></div>
 </div>
 <div class="stage"><div class="frame" id="frame">
 <svg viewBox="0 0 700 600" role="img" aria-label="Illustration of Naser, a bearded programmer with glasses and a hoodie, sitting at a desk with a laptop and a mug of coffee in front of a window. The sky outside follows the real time of day and season: sun by day, stars and a warm lamp at night, rain in winter.">
 <defs>
- <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop id="sk1" offset="0" stop-color="#4fb3ee"/><stop id="sk2" offset="1" stop-color="#bfe8fb"/></linearGradient>
+ <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop id="sk1" offset="0" stop-color="#4fb3ee"/><stop id="sk3" offset=".58" stop-color="#cfe9f7"/><stop id="sk2" offset="1" stop-color="#bfe8fb"/></linearGradient>
  <radialGradient id="lampG"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".45" stop-color="#ffb85c" stop-opacity=".35"/><stop offset="1" stop-color="#ffb85c" stop-opacity="0"/></radialGradient>
  <radialGradient id="sunG"><stop offset="0" stop-color="#fff2b0" stop-opacity=".9"/><stop offset="1" stop-color="#ffd25c" stop-opacity="0"/></radialGradient>
  <clipPath id="win"><rect x="90" y="50" width="520" height="330"/></clipPath>
@@ -245,6 +270,13 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   <path id="hillF" d="M60 330q90-50 190-24t210-20 180 14v110H60z" fill="#8bc786" stroke="#2a2118" stroke-width="3.5"/>
   <path id="hillN" d="M60 370q130-40 260-14t320-8v60H60z" fill="#4f9d69" stroke="#2a2118" stroke-width="3.5"/>
   <g id="houses" stroke="#2a2118" stroke-width="3" transform="translate(-250 4)"><path d="M470 330v-26l16-14 16 14v26z" fill="#fff7e6"/><rect x="480" y="314" width="12" height="16" fill="#ffd27a" id="hwin"/><path d="M520 336v-18l12-10 12 10v18z" fill="#f4d9b8"/></g>
+  <g id="tree" opacity="0" transform="translate(30.5 32.4) scale(.85)" stroke="#2a2118" stroke-width="3.2" fill="none" stroke-linecap="round"><path d="M470 336v-58"/><path d="M470 302l-18-16M470 294l15-18M470 314l-13-13M452 286l-9-13M485 276l7-13"/></g>
+  <g id="bloom" opacity="0" transform="translate(30.5 32.4) scale(.85)"><g fill="#ffc9d8" stroke="#2a2118" stroke-width="1.4"><circle cx="452" cy="274" r="6"/><circle cx="470" cy="262" r="6.5"/><circle cx="492" cy="262" r="5.5"/><circle cx="437" cy="286" r="5"/><circle cx="459" cy="290" r="5.5"/><circle cx="484" cy="288" r="5"/><circle cx="500" cy="276" r="5"/></g></g>
+  <g id="amber" opacity="0" transform="translate(30.5 32.4) scale(.85)"><g fill="#e08a2e" stroke="#2a2118" stroke-width="1.4"><circle cx="452" cy="276" r="5.5"/><circle cx="470" cy="264" r="6"/><circle cx="491" cy="264" r="5"/><circle cx="438" cy="288" r="4.5"/><circle cx="460" cy="291" r="5"/><circle cx="483" cy="289" r="4.5"/></g></g>
+  <g id="birds" opacity="0"></g>
+  <g id="shimmer" opacity="0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"></g>
+  <g id="petals" opacity="0"></g>
+  <g id="leaves" opacity="0"></g>
   <g id="rain"></g>
   <rect id="flash" x="60" y="30" width="580" height="370" fill="#fff" opacity="0"/>
   <g stroke="#fff" stroke-width="10" opacity=".08"><path d="M130 50l-60 330M220 50l-60 330"/></g>
@@ -328,6 +360,7 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
  <path class="rough" d="M0 585q350-26 700 0v15H0z" fill="#b8574a" stroke="#2a2118" stroke-width="4"/>
 </g>
 <!-- night overlay (room only) -->
+<path id="warmR" fill-rule="evenodd" fill="#ff9a52" opacity="0" d="M0 0H700V600H0ZM90 50H610V380H90Z"/>
 <path id="nightR" fill-rule="evenodd" fill="#0b1030" opacity="0" d="M0 0H700V600H0ZM90 50H610V380H90Z"/>
 <circle class="lampglow" id="lampglow" cx="165" cy="360" r="190" fill="url(#lampG)" opacity="0"/>
 </svg>
@@ -335,36 +368,44 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
  <div class="bar"><button class="x" id="closeScreen" type="button" aria-label="Close the laptop screen"><span aria-hidden="true">&times;</span></button><span class="title">naser@desk ~ zsh</span><span class="esc">esc to close</span></div>
  <div class="termbody" id="term" tabindex="0">
   <div class="blk"><p class="cmd" data-cmd="ls ~/apps"></p><ul><li><a href="https://play.google.com/store/apps/details?id=com.nrk.taskora" target="_blank" rel="noopener"><b>taskora</b><span>big goal into daily tasks, Focus Mode</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.nrk.sana" target="_blank" rel="noopener"><b>sana</b><span>PCOS cycle tracker, real range</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.nrk.memomap" target="_blank" rel="noopener"><b>memomap</b><span>social map of photos and notes</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.nrk.handcrafted" target="_blank" rel="noopener"><b>handcrafted</b><span>artisan marketplace, 13 languages</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.nrk.laughchallenge" target="_blank" rel="noopener"><b>laughchallenge</b><span>try-not-to-laugh game, Flame</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.nrk.stolen" target="_blank" rel="noopener"><b>stolen</b><span>anti-theft for phones</span></a></li></ul></div>
-  <div class="blk"><p class="cmd" data-cmd="cat ~/projects.txt"></p><ul><li><a class="local" href="#work"><b>speakflow</b><span>floating teleprompter overlay</span></a></li><li><a class="local" href="#work"><b>rasheeq</b><span>AI health companion, Egyptian Arabic</span></a></li><li><a class="local" href="#work"><b>field-sales</b><span>offline-first, ESC/POS (private)</span></a></li><li><a class="local" href="#work"><b>hr-ops</b><span>GPS attendance, payroll (private)</span></a></li><li><a class="local" href="#work"><b>wvp-parking</b><span>valet queue, payments (private)</span></a></li><li><a class="local" href="#work"><b>athletic-events</b><span>brackets, live scoreboards (private)</span></a></li></ul></div>
-  <div class="blk"><p class="cmd" data-cmd="open contact"></p><ul><li><a href="https://wa.me/201133282247" target="_blank" rel="noopener"><b>whatsapp</b><span>+20 113 328 2247</span></a></li><li><a href="https://www.linkedin.com/in/naser-ahmed-8673ba8b/" target="_blank" rel="noopener"><b>linkedin</b><span>naser-ahmed</span></a></li><li><a href="https://github.com/nram1234" target="_blank" rel="noopener"><b>github</b><span>nram1234</span></a></li><li><a href="Naser-Ahmed-CV.pdf"><b>cv.pdf</b><span>download</span></a></li></ul></div>
+  <div class="blk"><p class="cmd" data-cmd="cat ~/projects.txt"></p><ul><li><a class="local" href="#work"><b>this-site</b><span>hand-built web portfolio</span></a></li><li><a class="local" href="#work"><b>speakflow</b><span>floating teleprompter overlay</span></a></li><li><a class="local" href="#work"><b>rasheeq</b><span>AI health companion, Egyptian Arabic</span></a></li><li><a class="local" href="#work"><b>field-sales</b><span>offline-first, ESC/POS (private)</span></a></li><li><a class="local" href="#work"><b>hr-ops</b><span>GPS attendance, payroll (private)</span></a></li><li><a class="local" href="#work"><b>wvp-parking</b><span>valet queue, payments (private)</span></a></li><li><a class="local" href="#work"><b>athletic-events</b><span>brackets, live scoreboards (private)</span></a></li></ul></div>
+  <div class="blk"><p class="cmd" data-cmd="open contact"></p><ul><li><a href="https://wa.me/201133282247" target="_blank" rel="noopener"><b>whatsapp</b><span>+20 113 328 2247</span></a></li><li><a href="mailto:Nramnaser12@gmail.com"><b>email</b><span>Nramnaser12@gmail.com</span></a></li><li><a href="https://www.linkedin.com/in/naser-ahmed-8673ba8b/" target="_blank" rel="noopener"><b>linkedin</b><span>naser-ahmed</span></a></li><li><a href="https://github.com/nram1234" target="_blank" rel="noopener"><b>github</b><span>nram1234</span></a></li><li><a href="Naser-Ahmed-CV.pdf"><b>cv.pdf</b><span>download</span></a></li></ul></div>
   <p class="end"><span class="pr">$</span> <span class="cur"></span></p>
  </div>
 </div>
 <span class="sticker" style="left:14px;top:14px;transform:rotate(-4deg)">no signal? no problem</span>
-<span class="sticker hint" id="hint" style="left:50%;bottom:3.5%">&#8593; open the laptop</span>
+<span class="sticker hint" id="hint" style="left:50%">&#8593; open the laptop</span>
 </div>
 <div class="hud"><button class="chip-btn" id="clock" type="button" aria-label="Play a time-lapse of the day outside the window"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="clocktxt"></span></button>
 <button class="chip-btn" id="sound" type="button" aria-pressed="false" aria-label="Turn ambient sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M17 9a4 4 0 010 6M19.5 6.5a8 8 0 010 11"/></svg><span id="soundtxt">Sound off</span></button></div>
+</div>
+<div class="yeardial" id="yeardial" hidden>
+ <span class="yd-cap">the window follows the year and the hour</span>
+ <div class="yd-row"><label for="mSlider">month</label><input id="mSlider" type="range" min="0" max="11" step="1" value="0" aria-label="Month of the year"><output id="mOut" for="mSlider">Jan</output></div>
+ <div class="yd-row"><label for="hSlider">hour</label><input id="hSlider" type="range" min="0" max="24" step="0.25" value="13" aria-label="Hour of the day"><output id="hOut" for="hSlider">1:00 PM</output></div>
+ <button class="yd-play" id="ydPlay" type="button">play the year</button>
 </div></div></header>
 
 <main>
 <section id="who"><div class="wrap who">
  <div class="reveal"><figure class="polaroid"><span class="tape"></span>
   <svg viewBox="0 0 300 300" role="img" aria-label="Sketch of Naser's face with glasses and beard on a yellow background"><rect width="300" height="300" fill="#ffc83d"/><g class="rough"><circle cx="150" cy="320" r="130" fill="#3b4a8a" stroke="#2a2118" stroke-width="4"/><ellipse cx="150" cy="150" rx="66" ry="74" fill="#d9a077" stroke="#2a2118" stroke-width="4"/><path d="M82 140q-8-76 62-80 74-6 76 80-16-40-50-46-40 14-88 46z" fill="#2a2118"/><path d="M84 158q2 86 66 90 64-4 66-90-12 40-34 46-16-14-32-14t-32 14q-22-6-34-46z" fill="#2a2118"/><path d="M130 222q20 12 40 0" stroke="#f6e7c8" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="124" cy="150" r="6" fill="#2a2118"/><circle cx="176" cy="150" r="6" fill="#2a2118"/><g fill="rgba(143,211,244,.35)" stroke="#2a2118" stroke-width="4.5"><rect x="94" y="128" width="52" height="40" rx="15"/><rect x="154" y="128" width="52" height="40" rx="15"/></g><path d="M146 146h8" stroke="#2a2118" stroke-width="4.5"/></g></svg>
-  <p>senior flutter engineer<br>(and a coffee person)</p></figure></div>
+  <p>senior flutter developer<br>(and a coffee person)</p></figure></div>
  <div class="reveal">
   <span class="tag">who is Naser?</span>
-  <h2>The parts of an app a business actually leans on.</h2>
-  <p>I'm Naser, a senior Flutter engineer based in Egypt. I build the unglamorous parts: checkout that survives a dropped connection, invoices that print from a phone, attendance that knows where staff really are.</p>
-  <p>I've shipped more than 50 mobile projects, from consumer apps to internal company systems. I add AI where it improves the product and the running costs still make sense.</p>
-  <ul class="facts"><li><b>50+</b>mobile projects shipped</li><li><b>Egypt</b>open to remote</li><li><b>Flutter</b>Dart, Riverpod, Bloc</li><li><b>Open</b>full-time or contract</li></ul>
+  <h2>The parts of a product a business actually leans on.</h2>
+  <p>I'm Naser, a senior Flutter developer based in Giza, Egypt. I build the unglamorous parts: checkout that survives a dropped connection, invoices that print from a phone, attendance that knows where staff really are.</p>
+  <p>That's 8 years of Flutter and Dart in production, and mobile development since 2013, across enterprise, government-service, retail POS, field-sales and consumer subscription apps. Apps I've shipped have reached up to 15K downloads, and games up to 50K.</p>
+  <p>Day to day that means pull request reviews, mentoring junior developers, and Scrum sprints.</p>
+  <p>Flutter is my core. I work AI-first with Claude, ChatGPT, Antigravity and OpenCode, including the prompt and skills libraries I maintain, and I review and test every output before release. I also design and build websites, including on WordPress. This page is one of my own web builds.</p>
+  <ul class="facts"><li><b>8 yrs</b>Flutter and Dart in production</li><li><b>15K</b>downloads on a shipped app</li><li><b>Remote</b>worldwide, from Egypt</li><li><b>Flutter</b>Dart, Riverpod, Bloc</li><li><b>Now</b>available immediately</li></ul>
  </div>
 </div></section>
 
 <section class="apps" id="apps"><div class="wrap">
  <span class="tag">on Google Play</span>
  <h2 class="reveal">Apps I've shipped</h2>
- <div class="appgrid"><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.taskora" target="_blank" rel="noopener"><span class=new>new</span><span class="icon" style="background:#c8e6c9" aria-hidden="true">T</span><span><h3>Taskora</h3><p>Turns a big goal into daily tasks. One-tap rescheduling when the day goes sideways, and a Focus Mode to get the work done.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.sana" target="_blank" rel="noopener"><span class=new>new</span><span class="icon" style="background:#ffcdd2" aria-hidden="true">S</span><span><h3>Sana</h3><p>A cycle tracker for PCOS that uses your real range instead of a fixed 28 days, with a PDF report to bring to your doctor.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.memomap" target="_blank" rel="noopener"><span class="icon" style="background:#b3e5fc" aria-hidden="true">M</span><span><h3>MemoMap</h3><p>A social map where people attach photos, video and notes to exact coordinates.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.handcrafted" target="_blank" rel="noopener"><span class="icon" style="background:#ffe0b2" aria-hidden="true">H</span><span><h3>Handcrafted</h3><p>A global marketplace for artisanal crafts, localized into 13 languages on device.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.laughchallenge" target="_blank" rel="noopener"><span class="icon" style="background:#fff59d" aria-hidden="true">L</span><span><h3>Laugh Challenge</h3><p>A try-not-to-laugh game built with Flame. ML Kit scores your expression each round.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.stolen" target="_blank" rel="noopener"><span class="icon" style="background:#d1c4e9" aria-hidden="true">S</span><span><h3>Stolen</h3><p>Anti-theft for phones. Verifies IMEI and serial, and reports location when a phone is lost.</p><span class="play">View on Google Play</span></span></a></div>
+ <div class="appgrid"><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.taskora" target="_blank" rel="noopener"><span class=new>new</span><span class="icon" style="background:#c8e6c9" aria-hidden="true">T</span><span><h3>Taskora</h3><p>A project and day planner with Gantt-style planning: a big goal becomes daily tasks, one-tap rescheduling when the day goes sideways, and a Focus Mode to get the work done.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.sana" target="_blank" rel="noopener"><span class=new>new</span><span class="icon" style="background:#ffcdd2" aria-hidden="true">S</span><span><h3>Sana</h3><p>A cycle tracker for PCOS that uses your real range instead of a fixed 28 days, with a PDF report to bring to your doctor.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.memomap" target="_blank" rel="noopener"><span class="icon" style="background:#b3e5fc" aria-hidden="true">M</span><span><h3>MemoMap</h3><p>A social map where people attach photos, video and notes to exact coordinates.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.handcrafted" target="_blank" rel="noopener"><span class="icon" style="background:#ffe0b2" aria-hidden="true">H</span><span><h3>Handcrafted</h3><p>A global marketplace for artisanal crafts, localized into 13 languages on device.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.laughchallenge" target="_blank" rel="noopener"><span class="icon" style="background:#fff59d" aria-hidden="true">L</span><span><h3>Laugh Challenge</h3><p>A try-not-to-laugh game built with Flame. ML Kit scores your expression each round.</p><span class="play">View on Google Play</span></span></a><a class="app reveal" href="https://play.google.com/store/apps/details?id=com.nrk.stolen" target="_blank" rel="noopener"><span class="icon" style="background:#d1c4e9" aria-hidden="true">S</span><span><h3>Stolen</h3><p>Anti-theft for phones. Verifies IMEI and serial, and reports location when a phone is lost.</p><span class="play">View on Google Play</span></span></a></div>
  <div class="appfoot reveal"><a class="btn main" href="https://play.google.com/store/apps/dev?id=9000142693481112485" target="_blank" rel="noopener">All apps on Google Play</a><a class="btn" href="https://github.com/nram1234" target="_blank" rel="noopener">Code on GitHub</a></div>
 </div></section>
 <section class="toolbox" id="toolbox"><div class="wrap">
@@ -373,20 +414,31 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
  <div class="tools reveal">
   <div class="tool"><i style="background:#b3e5fc">F</i><span>Flutter</span><small>Dart, Clean Architecture</small></div>
   <div class="tool"><i style="background:#ffe0b2">Fb</i><span>Firebase</span><small>Auth, push, backend</small></div>
+  <div class="tool"><i style="background:#c8e6c9">Sb</i><span>Supabase</span><small>Backend and data</small></div>
+  <div class="tool"><i style="background:#b3e5fc">Sk</i><span>Swift, Kotlin</span><small>Native iOS and Android</small></div>
   <div class="tool"><i style="background:#c8e6c9">Is</i><span>Isar, Hive, SQLite</span><small>Offline sync</small></div>
   <div class="tool"><i style="background:#e1bee7">Rp</i><span>Riverpod, Bloc</span><small>State management</small></div>
   <div class="tool"><i style="background:#fff59d">ESC</i><span>ESC/POS</span><small>Bluetooth printing</small></div>
   <div class="tool"><i style="background:#ffcdd2">GPS</i><span>Location</span><small>Geofencing, background</small></div>
-  <div class="tool"><i style="background:#d1c4e9">AI</i><span>TFLite, Claude, Whisper</span><small>On device and API</small></div>
-  <div class="tool"><i style="background:#cfd8dc">Gt</i><span>Git and CI/CD</span><small>REST APIs, Maps</small></div>
+  <div class="tool"><i style="background:#d1c4e9">AI</i><span>ML Kit, Claude, Whisper</span><small>On device and API</small></div>
+  <div class="tool"><i style="background:#bbdefb">Web</i><span>Websites</span><small>Design and build, full-stack</small></div>
+  <div class="tool"><i style="background:#c5e1f5">WP</i><span>WordPress</span><small>Sites and content</small></div>
+  <div class="tool"><i style="background:#ffe0b2">Cl</i><span>Claude, ChatGPT</span><small>Prompts and skills</small></div>
+  <div class="tool"><i style="background:#dcedc8">Ag</i><span>Antigravity, OpenCode</span><small>AI-assisted builds</small></div>
+  <div class="tool"><i style="background:#cfd8dc">Gt</i><span>GitHub Actions, Fastlane</span><small>Play and App Store release</small></div>
  </div>
  <div class="skills">
   <div class="skill reveal"><h3>Offline-first sync</h3><p>Local databases that keep every transaction safe through dropouts and reconcile cleanly on reconnect.</p></div>
   <div class="skill reveal"><h3>Hardware and printing</h3><p>Receipts and invoices over Bluetooth with ESC/POS, tested against real thermal printers.</p></div>
   <div class="skill reveal"><h3>Location</h3><p>Battery-conscious background GPS, route history and geofenced attendance.</p></div>
-  <div class="skill reveal"><h3>AI in production</h3><p>TensorFlow Lite and MediaPipe on the device; Claude and Whisper through APIs. Used where they help and the unit costs hold.</p></div>
+  <div class="skill reveal"><h3>AI in production</h3><p>ML Kit on the device; Claude Vision and Whisper through APIs. Used where they help and the unit costs hold.</p></div>
   <div class="skill reveal"><h3>Business systems</h3><p>Point of sale, HR, field sales, and reporting dashboards that team leads can act on.</p></div>
-  <div class="skill reveal"><h3>Architecture</h3><p>Clean Architecture with Riverpod or Bloc, so the codebase stays workable as it grows.</p></div>
+  <div class="skill reveal"><h3>Websites and WordPress</h3><p>I design and build websites, from hand-built pages to WordPress, and can take a product from the app to the site around it.</p></div>
+  <div class="skill reveal"><h3>Building with AI tools</h3><p>Claude, ChatGPT, Antigravity and OpenCode, with the prompt and skills libraries I maintain so the output is repeatable, not lucky. Every output reviewed and tested before release.</p></div>
+  <div class="skill reveal"><h3>Architecture</h3><p>Clean Architecture and MVVM with Riverpod or Bloc, SOLID principles, so the codebase stays workable as it grows.</p></div>
+  <div class="skill reveal"><h3>Security</h3><p>Secure authentication including biometric login and secure storage, on enterprise client applications. The clients stay unnamed.</p></div>
+  <div class="skill reveal"><h3>Mentoring and code review</h3><p>I review pull requests and mentor junior developers. More than one developer I trained went on to land an internship at A2Z Media Group.</p></div>
+  <div class="skill reveal"><h3>Agile delivery</h3><p>Agile Scrum with sprint boards and issue tracking, across more than one tool.</p></div>
  </div>
 </div></section>
 
@@ -397,9 +449,14 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   <button class="pill" data-f="all" aria-pressed="true">All</button>
   <button class="pill" data-f="consumer" aria-pressed="false">Consumer apps</button>
   <button class="pill" data-f="business" aria-pressed="false">Business systems</button>
+  <button class="pill" data-f="web" aria-pressed="false">Web</button>
   <button class="pill" data-f="ai" aria-pressed="false">AI</button>
  </div>
  <div class="grid" id="grid">
+  <article class="card" data-t="web"><div class="thumb" style="background:#bbdefb"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><rect x="50" y="18" width="200" height="84" rx="8"/><path d="M50 38h200M70 28h.1M84 28h.1M98 28h.1M70 54h80M70 70h110M70 84h60"/></g></svg><b>&lt;/&gt;</b></div><div class="body"><span class="chip" style="width:max-content">Web build</span><h3>This portfolio</h3><p>The page you're on. Hand-built as one file: illustrated in SVG, with a scene that follows the visitor's time and season, synthesized ambient sound, and a laptop you can open. No framework and no build step.</p><div class="stack">HTML, CSS, JavaScript, SVG, Web Audio</div></div></article>
+  <article class="card" data-t="web"><div class="thumb" style="background:#c5e1f5"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><circle cx="150" cy="60" r="42"/><path d="M118 50l16 40 16-30 16 30 16-40"/></g></svg><b>WP</b></div><div class="body"><span class="chip" style="width:max-content">Service</span><h3>Websites and WordPress</h3><p>I design and build websites, including on WordPress, for people who want a site that is theirs and works on a phone first.</p><div class="stack">Design, build, WordPress</div><p class="note">Client work is private. Walkthrough on request.</p></div></article>
+  <article class="card" data-t="web ai"><div class="thumb" style="background:#dcedc8"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><rect x="60" y="30" width="180" height="60" rx="10"/><path d="M80 52l16 10-16 10M110 74h40"/></g></svg><b>AI</b></div><div class="body"><span class="chip" style="width:max-content">Workflow</span><h3>Building with AI tools</h3><p>I build with Claude, ChatGPT, Antigravity and OpenCode, and I write and manage the prompts and skills that drive them, for apps and for the web.</p><div class="stack">Claude, ChatGPT, Antigravity, OpenCode, prompts, skills</div></div></article>
+
   <article class="card" data-t="consumer"><div class="thumb" style="background:#b3e5fc"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><path d="M0 40q70-30 140 0t160-10M0 80q80-30 150 0t150-10"/></g></svg><b>M</b></div><div class="body"><span class="chip" style="width:max-content">Consumer app</span><h3>MemoMap</h3><p>A social map where people attach photos, video and notes to exact coordinates. Clustering and local caching keep a shared global map smooth.</p><div class="stack">Geospatial clustering, GPS streams, media caching, cloud sync</div><div class="meta"><a class="go" href="https://play.google.com/store/apps/details?id=com.nrk.memomap" target="_blank" rel="noopener">Google Play</a></div></div></article>
   <article class="card" data-t="consumer ai"><div class="thumb" style="background:#ffe0b2"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><circle cx="40" cy="30" r="14"/><circle cx="250" cy="90" r="18"/><path d="M0 100l60-40 60 40 60-40 60 40 60-40"/></g></svg><b>H</b></div><div class="body"><span class="chip" style="width:max-content">Consumer app</span><h3>Handcrafted</h3><p>A global marketplace for artisanal crafts. On-device translation localizes product titles and descriptions into 13 languages in real time, on a Firebase backend.</p><div class="stack">On-device ML translation, Firebase, dynamic localization</div><div class="meta"><a class="go" href="https://play.google.com/store/apps/details?id=com.nrk.handcrafted" target="_blank" rel="noopener">Google Play</a></div></div></article>
   <article class="card" data-t="consumer ai"><div class="thumb" style="background:#ffcdd2"><svg viewBox="0 0 300 120"><g fill="none" stroke="#2a2118" stroke-width="2"><path d="M20 90q30-70 60 0t60 0 60 0 60 0"/><circle cx="150" cy="30" r="12"/></g></svg><b>L</b></div><div class="body"><span class="chip" style="width:max-content">Consumer app</span><h3>Laugh Challenge</h3><p>A try-not-to-laugh game built with Flame. ML Kit tracks the player's expression to score each round, with leaderboards, sharing and AdMob.</p><div class="stack">Flame, ML Kit, real-time scoring, AdMob</div><div class="meta"><a class="go" href="https://play.google.com/store/apps/details?id=com.nrk.laughchallenge" target="_blank" rel="noopener">Google Play</a></div></div></article>
@@ -419,10 +476,11 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   <div class="ccard">
    <span class="tag">let's talk</span>
    <h2>Hiring, or have a project?</h2>
-   <p>I'm looking for a full-time, remote or contract role. Message me with what you're building and I'll reply with how I'd approach it.</p>
+   <p>I'm available immediately for remote work, up to 50 hours a week, on mobile or on the web, and I keep hours that suit teams in other time zones. Message me with what you're building and I'll reply with how I'd approach it.</p>
    <div class="links">
     <a href="https://wa.me/201133282247" target="_blank" rel="noopener">WhatsApp <span>+20 113 328 2247</span></a>
     <a href="tel:+201133282247">Phone <span>+20 113 328 2247</span></a>
+    <a href="mailto:Nramnaser12@gmail.com">Email <span>Nramnaser12@gmail.com</span></a>
     <a href="https://www.linkedin.com/in/naser-ahmed-8673ba8b/" target="_blank" rel="noopener">LinkedIn <span>Naser Ahmed</span></a>
     <a href="https://github.com/nram1234" target="_blank" rel="noopener">GitHub <span>nram1234</span></a>
     <a href="Naser-Ahmed-CV.pdf">Download CV <span>PDF</span></a>
@@ -443,88 +501,137 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
  pills.forEach(function(p){p.addEventListener('click',function(){
   pills.forEach(function(x){x.setAttribute('aria-pressed',x===p)});
   var f=p.dataset.f;var n=0;cards.forEach(function(c){var show=(f==='all'||c.dataset.t.split(' ').indexOf(f)>-1);c.hidden=!show;c.classList.remove('pop');if(show){void c.offsetWidth;c.style.animationDelay=(n++*45)+'ms';c.classList.add('pop')}});})});
+ var qf=new URLSearchParams(location.search).get('filter');if(qf){var fp=document.querySelector('.pill[data-f="'+qf+'"]');if(fp)fp.click()}
  var els=document.querySelectorAll('.reveal');document.querySelectorAll('.appgrid .reveal,.tools .tool,.skills .skill').forEach(function(e,i){e.style.transitionDelay=((i%3)*90)+'ms'});if(location.search.indexOf('still')>-1)els.forEach(function(e){e.classList.add('in')});
  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('in')});
 
  /* ---------- scene ---------- */
  var q=new URLSearchParams(location.search),now=new Date();if(q.has('still'))document.documentElement.classList.add('still');
  var realH=q.has('h')?parseFloat(q.get('h')):now.getHours()+now.getMinutes()/60;
- var month=q.has('m')?parseInt(q.get('m'))-1:now.getMonth();
- var winter=month===11||month<=1, summer=month>=5&&month<=8;
- var rainy=q.has('rain')?q.get('rain')==='1':winter;
- var seasonName=winter?'winter':summer?'summer':(month<=4?'spring':'autumn');
+ var realM=q.has('m')?((parseInt(q.get('m'),10)-1+12)%12):now.getMonth();
+ var rainOverride=q.has('rain')?q.get('rain')==='1':null;
+ var curM=realM,curH=realH;
+ var MONTH=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ var SEASON=['winter','winter','spring','spring','spring','summer','summer','summer','autumn','autumn','autumn','winter'];
+ var SC={
+  winter:{far:'#7fae86',near:'#4a8a62',arc:180,size:.95,tint:'#c9d8e0',tintAmt:.34,cloud:1,petal:0,leaf:0,bird:0,shim:0,tree:1},
+  spring:{far:'#a9d47f',near:'#5fae74',arc:230,size:1,tint:'#dff0c8',tintAmt:.2,cloud:.72,petal:1,leaf:0,bird:1,shim:0,tree:1},
+  summer:{far:'#a9c97a',near:'#7fa95a',arc:215,size:1.12,tint:'#7ec8f2',tintAmt:.16,cloud:.34,petal:0,leaf:0,bird:1,shim:1,tree:0},
+  autumn:{far:'#d9a24a',near:'#8a6a3a',arc:215,size:1.02,tint:'#f3c07a',tintAmt:.24,cloud:.62,petal:0,leaf:1,bird:0,shim:0,tree:1}
+ };
+ var ARC={winter:[6.9,17.1],spring:[6.0,18.2],summer:[5.3,19.0],autumn:[6.3,17.8]};
+ var ARC_H={winter:120,spring:175,summer:215,autumn:160};
  function hex(c){return[1,3,5].map(function(i){return parseInt(c.substr(i,2),16)})}
  function mix(a,b,t){a=hex(a);b=hex(b);return'#'+a.map(function(v,i){return('0'+Math.round(v+(b[i]-v)*t).toString(16)).slice(-2)}).join('')}
  var K=[[0,'#0a1030','#1b2250',.55],[5,'#1c2150','#4a3f7a',.45],[6.5,'#5f9fdc','#ffb98a',.15],[8,'#7cc7f2','#d6f0fb',0],[12,'#4fb3ee','#bfe8fb',0],[16,'#7cc7f2','#fde7b8',0],[18,'#5b7cc0','#ff9a62',.1],[19.5,'#2a2a6a','#9a4f7a',.35],[21,'#0a1030','#1b2250',.55],[24,'#0a1030','#1b2250',.55]];
  function sky(h){h=((h%24)+24)%24;for(var i=0;i<K.length-1;i++){var a=K[i],b=K[i+1];if(h>=a[0]&&h<=b[0]){var t=(h-a[0])/(b[0]-a[0]);return{t:mix(a[1],b[1],t),b:mix(a[2],b[2],t),d:a[3]+(b[3]-a[3])*t}}}return{t:K[0][1],b:K[0][2],d:.55}}
- // stars
  var st=$('stars'),seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
  for(var i=0;i<46;i++){var c=document.createElementNS(NS,'circle');c.setAttribute('cx',70+rnd()*560);c.setAttribute('cy',40+rnd()*230);c.setAttribute('r',(.8+rnd()*1.8).toFixed(1));c.setAttribute('fill','#fff6d6');if(i%3==0){c.setAttribute('class','twinkle');c.style.animationDelay=(-rnd()*3)+'s'}st.appendChild(c)}
- // rain drops
  var rg=$('rain');
  for(var j=0;j<48;j++){var l=document.createElementNS(NS,'line'),x=60+rnd()*620,y=rnd()*-200;l.setAttribute('x1',x);l.setAttribute('y1',y);l.setAttribute('x2',x-6);l.setAttribute('y2',y+22);l.setAttribute('stroke','#dff1ff');l.setAttribute('stroke-width',(1.3+rnd()*1.4).toFixed(1));l.setAttribute('stroke-linecap','round');l.setAttribute('class','drop');l.style.animationDuration=(.55+rnd()*.5)+'s';l.style.animationDelay=(-rnd()*1.2)+'s';rg.appendChild(l)}
  var dg=$('drips');
  for(var k=0;k<12;k++){var d=document.createElementNS(NS,'ellipse');d.setAttribute('cx',100+rnd()*500);d.setAttribute('cy',60+rnd()*140);d.setAttribute('rx',3+rnd()*2);d.setAttribute('ry',4+rnd()*3);d.setAttribute('class','glassdrip');d.style.animationDelay=(-rnd()*7)+'s';d.style.animationDuration=(5+rnd()*5)+'s';dg.appendChild(d)}
- rg.style.display=dg.style.display=rainy?'':'none';
- var rainAmt=rainy?1:0;
+ // petals, leaves, birds, heat shimmer
+ var pg=$('petals');
+ for(var p=0;p<16;p++){var pe=document.createElementNS(NS,'ellipse');pe.setAttribute('cx',(80+rnd()*540).toFixed(1));pe.setAttribute('cy',(30+rnd()*80).toFixed(1));pe.setAttribute('rx',(3.2+rnd()*1.5).toFixed(1));pe.setAttribute('ry',(1.9+rnd()*.8).toFixed(1));pe.setAttribute('fill',rnd()>.5?'#ffc9d8':'#ffdde6');pe.setAttribute('stroke','#2a2118');pe.setAttribute('stroke-width','1.2');pe.setAttribute('class','petal');pe.style.animationDuration=(10+rnd()*8).toFixed(1)+'s';pe.style.animationDelay=(-rnd()*16).toFixed(1)+'s';pg.appendChild(pe)}
+ var lvg=$('leaves');
+ for(var p2=0;p2<14;p2++){var le=document.createElementNS(NS,'path');le.setAttribute('d','M0 0q7 5 0 11q-7-6 0-11');le.setAttribute('fill',['#e08a2e','#c9662a','#d9a24a'][p2%3]);le.setAttribute('stroke','#2a2118');le.setAttribute('stroke-width','1.3');le.setAttribute('class','leaf');le.setAttribute('transform','translate('+(80+rnd()*540).toFixed(1)+' '+(30+rnd()*80).toFixed(1)+')');le.style.animationDuration=(8+rnd()*7).toFixed(1)+'s';le.style.animationDelay=(-rnd()*14).toFixed(1)+'s';lvg.appendChild(le)}
+ var bg=$('birds');
+ for(var b2=0;b2<3;b2++){var bw=document.createElementNS(NS,'g');bw.setAttribute('transform','translate('+(120+b2*140)+' '+(86+b2*34)+') scale('+(.8+b2*.15).toFixed(2)+')');var bp=document.createElementNS(NS,'path');bp.setAttribute('d','M-9 0q9-7 9 0q0-7 9 0');bp.setAttribute('fill','none');bp.setAttribute('stroke','#2a2118');bp.setAttribute('stroke-width','2.6');bp.setAttribute('stroke-linecap','round');bp.setAttribute('class','bird');bp.style.animationDuration=(26+b2*9)+'s';bp.style.animationDelay=(-b2*11)+'s';bw.appendChild(bp);bg.appendChild(bw)}
+ var sg=$('shimmer');
+ for(var s2=0;s2<4;s2++){var sp=document.createElementNS(NS,'path');sp.setAttribute('d','M0 0q22-7 44 0t44 0');sp.setAttribute('class','shim');sp.setAttribute('transform','translate('+(150+s2*90)+' '+(300+s2*10)+')');sp.style.animationDelay=(-s2*1.3)+'s';sg.appendChild(sp)}
  var parallax=$('parallax');
- var pend=null;$('frame').addEventListener('pointerleave',function(){parallax.style.transform=''});
+ $('frame').addEventListener('pointerleave',function(){parallax.style.transform=''});
  $('frame').addEventListener('pointermove',function(e){if(e.pointerType!=='mouse'||reduce)return;var r=this.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;parallax.style.transform='translate('+(x*-14).toFixed(1)+'px,'+(y*-8).toFixed(1)+'px)'});
- function setHour(h){
-  var s=sky(h);h=((h%24)+24)%24;
-  var g=rainAmt*.55,grey='#8896a6';
-  var top=mix(s.t,mix(grey,'#0b1030',s.d*1.2>1?1:s.d*1.2),g),bot=mix(s.b,mix(grey,'#1b2250',s.d>1?1:s.d),g);
+ function seasonOf(m){return SEASON[((Math.round(m)%12)+12)%12]}
+ function isRainy(m){var sn=seasonOf(m);return rainOverride===null?sn==='winter':rainOverride}
+ var rainAmt=0;
+ function render(m,h){
+  m=((m%12)+12)%12;var sn=seasonOf(m),s=SC[sn];
+  var rainy=rainOverride===null?sn==='winter':rainOverride;rainAmt=rainy?1:0;
+  var sy=sky(h),dark=sy.d,g=rainAmt*.55,grey='#8896a6';
+  var top=mix(sy.t,mix(grey,'#0b1030',Math.min(1,sy.d*1.2)),g),bot=mix(sy.b,mix(grey,'#1b2250',Math.min(1,sy.d)),g);
+  var lift=1-Math.min(1,dark*1.6);
+  top=mix(top,s.tint,s.tintAmt*lift);bot=mix(bot,s.tint,s.tintAmt*lift);
+  var warm=0;
+  if(h>=4.6&&h<7.8)warm=1-Math.abs(h-6.2)/1.6;else if(h>=16.6&&h<20.1)warm=1-Math.abs(h-18.3)/1.7;
+  warm=Math.max(0,Math.min(1,warm))*(rainy?.3:1);
+  top=mix(top,'#ffb98a',warm*.5);bot=mix(bot,'#ff8a54',warm*.6);
+  var mid=mix(top,bot,.5);mid=mix(mid,'#ffc08a',warm*.7);
+  $('sk3').setAttribute('stop-color',mid);
   $('sk1').setAttribute('stop-color',top);$('sk2').setAttribute('stop-color',bot);
-  var dark=s.d;$('nightR').setAttribute('opacity',(dark*.78).toFixed(3));
-  $('lampglow').setAttribute('opacity',Math.min(1,dark*1.9).toFixed(3));
-  $('stars').setAttribute('opacity',Math.max(0,Math.min(1,(dark-.28)/.22))*(1-rainAmt*.85));
+  $('nightR').setAttribute('opacity',Math.min(.84,dark*.84).toFixed(3));
+  $('warmR').setAttribute('opacity',(warm*.2).toFixed(3));
+  $('lampglow').setAttribute('opacity',Math.min(1,Math.max(dark*1.9,warm*.55)).toFixed(3));
+  $('stars').setAttribute('opacity',(Math.max(0,Math.min(1,(dark-.28)/.22))*(1-rainAmt*.85)).toFixed(3));
   $('hwin').setAttribute('fill',dark>.3?'#ffd27a':'#bfe0ee');
-  // sun: 6..18
-  var rise=summer?5.5:winter?6.8:6.2,set=summer?18.8:winter?17.2:18;
-  var p=(h-rise)/(set-rise),sun=$('sun');
-  if(p>-.12&&p<1.12){var x=140+p*420,y=370-Math.sin(Math.PI*Math.max(0,Math.min(1,p)))*(summer?270:winter?190:230)+(p<0||p>1?30:0);var near=1-Math.sin(Math.PI*Math.max(0,Math.min(1,p)));var sc=(summer?1.25:1)*(1+near*.25);
-   sun.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+sc.toFixed(2)+')');
-   $('sundisc').setAttribute('fill',mix('#ffc83d','#ff7a3d',near*near));
-   var edge=p<0?1+p*8:p>1?1-(p-1)*8:1;sun.setAttribute('opacity',(rainAmt?.18:1)*Math.max(0,Math.min(1,edge)));
-   $('sunglow').setAttribute('r',summer?150:110);
+  var ar=ARC[sn],rise=ar[0],set=ar[1],p=(h-rise)/(set-rise),sun=$('sun');
+  if(p>-.12&&p<1.12){var sx=140+p*420,syy=306-Math.sin(Math.PI*Math.max(0,Math.min(1,p)))*ARC_H[sn]+(p<0||p>1?26:0);var near=1-Math.sin(Math.PI*Math.max(0,Math.min(1,p)));var sc=s.size*(1+near*.22);
+   sun.setAttribute('transform','translate('+sx.toFixed(1)+' '+syy.toFixed(1)+') scale('+sc.toFixed(2)+')');
+   var disc=mix('#ffc83d','#ff7a3d',near*near);if(sn==='summer')disc=mix(disc,'#fff2b0',Math.max(0,1-near*1.6)*.55);
+   $('sundisc').setAttribute('fill',disc);
+   var edge=p<0?1+p*8:p>1?1-(p-1)*8:1;sun.setAttribute('opacity',(rainAmt?.16:1)*Math.max(0,Math.min(1,edge)));
+   $('sunglow').setAttribute('r',sn==='summer'?150:110);
   }else sun.setAttribute('opacity',0);
-  // moon: 18..30
   var mp=((h-18+24)%24)/12,moon=$('moon');
-  if(mp<1){moon.setAttribute('transform','translate('+(130+mp*440).toFixed(1)+' '+(340-Math.sin(Math.PI*mp)*230).toFixed(1)+')');moon.setAttribute('opacity',(1-rainAmt*.85)*Math.min(1,Math.min(mp,1-mp)*8))}else moon.setAttribute('opacity',0);
-  // clouds & land
+  if(mp<1){moon.setAttribute('transform','translate('+(130+mp*440).toFixed(1)+' '+(306-Math.sin(Math.PI*mp)*190).toFixed(1)+')');moon.setAttribute('opacity',((1-rainAmt*.85)*Math.min(1,Math.min(mp,1-mp)*8)).toFixed(3))}else moon.setAttribute('opacity',0);
   var cc=mix(mix('#ffffff',grey,rainAmt*.8),'#2b3350',Math.min(1,dark*1.3));
-  var co=rainAmt?1:summer?.28:.75;
-  ['c1','c2','c3'].forEach(function(id,i){var e=$(id);e.setAttribute('fill',cc);e.style.opacity=(id==='c3'&&!rainAmt)?co*.5:co});
-  var f1=summer?'#a9c97a':winter?'#7fae86':'#8bc786',n1=summer?'#7fa95a':winter?'#4a8a62':'#4f9d69';
-  $('hillF').setAttribute('fill',mix(f1,'#1d3a4a',Math.min(1,dark*1.5)));
-  $('hillN').setAttribute('fill',mix(n1,'#122a36',Math.min(1,dark*1.5)));
-  $('flash').style.display=rainAmt?'':'none';
-  if(window.__audio)window.__audio.update(h,dark);
+  var co=rainAmt?1:s.cloud*(1-Math.min(1,dark*1.1)*.35);
+  ['c1','c2','c3'].forEach(function(id,ix){var e=$(id);e.setAttribute('fill',cc);e.style.opacity=(id==='c3'&&!rainAmt)?co*.5:co});
+  $('hillF').setAttribute('fill',mix(s.far,'#1d3a4a',Math.min(1,dark*1.5)));
+  $('hillN').setAttribute('fill',mix(s.near,'#122a36',Math.min(1,dark*1.5)));
+  $('tree').setAttribute('opacity',s.tree?(sn==='spring'?.9:.75):0);
+  $('bloom').setAttribute('opacity',sn==='spring'?1:0);
+  $('amber').setAttribute('opacity',sn==='autumn'?1:0);
+  $('petals').style.opacity=(s.petal&&dark<.55)?1:0;
+  $('leaves').style.opacity=(s.leaf&&dark<.62)?1:0;
+  $('birds').style.opacity=(s.bird&&dark<.22)?.9:0;
+  $('shimmer').style.opacity=(s.shim&&dark<.06)?.5:0;
+  rg.style.display=dg.style.display=rainy?'':'none';
+  $('flash').style.display=rainy?'':'none';
+  if(window.__audio)window.__audio.update(h,dark,sn,rainAmt);
  }
- var cur=realH;
- function label(h){h=((h%24)+24)%24;var hh=Math.floor(h),mm=Math.floor((h-hh)*60);var ap=hh>=12?'PM':'AM';var h12=hh%12||12;
-  var part=h<5?'night':h<8?'dawn':h<17?'day':h<20?'sunset':'night';
-  return '<span class="full">'+h12+':'+('0'+mm).slice(-2)+' '+ap+' · '+seasonName+(rainy?' rain':'')+' '+part+'</span><span class="short">'+h12+' '+ap+' · '+(rainy?'rain':part)+'</span>'}
- function show(h){setHour(h);$('clocktxt').innerHTML=label(h)}
+ function labelHour(h){h=((h%24)+24)%24;var hh=Math.floor(h),mm=Math.floor((h-hh)*60),ap=hh>=12?'PM':'AM',h12=hh%12||12;return h12+':'+('0'+mm).slice(-2)+' '+ap}
+ function label(m,h){
+  var sn=seasonOf(m),mo=MONTH[((Math.round(m)%12)+12)%12],rainy=rainOverride===null?sn==='winter':rainOverride;
+  var hh=((h%24)+24)%24,part=hh<4.8?'night':hh<7.6?'dawn':hh<16.8?'day':hh<19.9?'dusk':'night';
+  return '<span class="full">'+labelHour(h)+' · '+mo+', '+sn+' '+part+(rainy?' · rain':'')+'</span><span class="short">'+labelHour(h)+' · '+sn+' '+part+'</span>'}
+ function show(m,h){curM=m;curH=h;render(m,h);$('clocktxt').innerHTML=label(m,h)}
  var busy=false,token=0;
- function anim(from,to,ms,done){
-  if(reduce){show(to);done&&done();return}
+ function animM(m0,h0,m1,h1,ms,done){
+  if(reduce){curM=m1;curH=h1;show(curM,curH);done&&done();return}
   busy=true;var my=++token,t0=performance.now();
-  (function f(t){if(my!==token)return;var k=Math.min(1,(t-t0)/ms),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;show(from+(to-from)*e);
-   if(k<1)requestAnimationFrame(f);else{busy=false;cur=to;done&&done()}})(t0);
+  (function f(t){if(my!==token)return;var k=Math.min(1,(t-t0)/ms),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+   show(m0+(m1-m0)*e,h0+(h1-h0)*e);
+   if(k<1)requestAnimationFrame(f);else{busy=false;curM=m1;curH=h1;show(curM,curH);done&&done()}})(t0);
  }
- // intro: a short time-lapse into the real hour
- if(q.has('still'))show(realH);else anim(realH-4,realH,2200);
- $('clock').addEventListener('click',function(){if(busy){token++;busy=false;show(realH);return}anim(realH,realH+24,6500,function(){show(realH)})});
- $('clock').setAttribute('aria-live','off');
+ if(q.has('still'))show(curM,curH);else animM(realM-2,realH-4,realM,realH,2600);
+ /* year + hour dial */
+ var dial=$('yeardial'),mSl=$('mSlider'),hSl=$('hSlider'),mOut=$('mOut'),hOut=$('hOut'),playBtn=$('ydPlay'),tourId=null;
+ function syncDial(){mSl.value=Math.round(((curM%12)+12)%12);hSl.value=Math.min(24,Math.max(0,curH)).toFixed(2);mOut.textContent=MONTH[+mSl.value];hOut.textContent=labelHour(curH)}
+ function stopTour(){if(tourId){cancelAnimationFrame(tourId);tourId=null}playBtn.textContent='play the year';syncDial()}
+ function setDial(v){dial.hidden=!v;$('clock').setAttribute('aria-expanded',v?'true':'false');if(v)syncDial()}
+ $('clock').setAttribute('aria-expanded','false');
+ $('clock').addEventListener('click',function(){token++;busy=false;setDial(dial.hidden)});
+ mSl.addEventListener('input',function(){token++;busy=false;stopTour();curM=+mSl.value;show(curM,curH);syncDial()});
+ hSl.addEventListener('input',function(){token++;busy=false;stopTour();curH=parseFloat(hSl.value);show(curM,curH);syncDial()});
+ playBtn.addEventListener('click',function(){
+  if(tourId){stopTour();return}
+  playBtn.textContent='stop the tour';
+  var t0=performance.now(),DUR=8200;
+  (function f(t){var k=Math.min(1,(t-t0)/DUR),mm=k*11.999,hh=5.5+(mm%1)*16;
+   show(mm,hh);
+   if(k<1)tourId=requestAnimationFrame(f);else{tourId=null;playBtn.textContent='play the year';curM=realM;curH=realH;show(curM,curH);syncDial()}
+  })(t0);
+ });
+ if(q.get('dial')==='1')setDial(true);
  if('IntersectionObserver' in window){new IntersectionObserver(function(es){$('frame').classList.toggle('off',!es[0].isIntersecting)}).observe($('frame'))}
- // lightning
  function bolt(){
-  if(rainAmt&&!document.hidden){var f=$('flash');var seq=[.4,.05,.28,0];seq.forEach(function(o,i){setTimeout(function(){f.setAttribute('opacity',o)},i*140)});
+  if(isRainy(curM)&&!document.hidden){var f=$('flash');var seq=[.4,.05,.28,0];seq.forEach(function(o,ix){setTimeout(function(){f.setAttribute('opacity',o)},ix*140)});
    if(window.__audio)setTimeout(function(){window.__audio.thunder()},700+Math.random()*900)}
   setTimeout(bolt,22000+Math.random()*30000);
  }
- if(rainy&&!reduce)setTimeout(bolt,9000);
+ if(isRainy(realM)&&!reduce)setTimeout(bolt,9000);
 
  /* ---------- laptop ---------- */
  var lap=$('laptop'),scr=$('screen'),hint=$('hint'),term=$('term'),cbtn=$('closeScreen'),isOpen=false,seqTok=0,timers=[];
@@ -583,7 +690,12 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   var cl=ctx.createOscillator();cl.type='square';cl.frequency.value=15;var clg=ctx.createGain();clg.gain.value=.5;cl.connect(clg);var cl2=ctx.createOscillator();cl2.frequency.value=.9;cl2.type='square';var c2g=ctx.createGain();c2g.gain.value=.5;cl2.connect(c2g);
   var gate=ctx.createGain();gate.gain.value=.0;cl.connect(gate);clg.disconnect();gate.connect(cg.gain);cl2.connect(gate.gain);cl.start();cl2.start();
   var bird=ctx.createGain();bird.gain.value=0;bird.connect(master);
-  var lv={rain:0,wind:0,cr:0,bird:0};
+  // cicadas: bandpassed noise with a fast amplitude pulse
+  var cic=ctx.createGain();cic.gain.value=0;cic.connect(master);
+  var cn=noise(),cf=ctx.createBiquadFilter();cf.type='bandpass';cf.frequency.value=5200;cf.Q.value=5.5;cn.connect(cf);
+  var cam=ctx.createGain();cam.gain.value=.55;cf.connect(cam);cam.connect(cic);
+  var clfo=ctx.createOscillator();clfo.type='sawtooth';clfo.frequency.value=36;var clg=ctx.createGain();clg.gain.value=.42;clfo.connect(clg);clg.connect(cam.gain);clfo.start();
+  var lv={rain:0,wind:0,cr:0,bird:0,cic:0,leaf:0};
   function chirp(){
    if(!on||lv.bird<.02){return}
    var n=2+Math.floor(Math.random()*3),t=ctx.currentTime+.05,base=2400+Math.random()*1400;
@@ -593,12 +705,24 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   // random drop ticks on the glass in rain
   function tick(){if(on&&lv.rain>.1){var t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(900+Math.random()*900,t);o.frequency.exponentialRampToValueAtTime(300,t+.04);g.gain.setValueAtTime(.05*lv.rain,t);g.gain.exponentialRampToValueAtTime(.0005,t+.05);o.connect(g);g.connect(master);o.start(t);o.stop(t+.06)}setTimeout(tick,120+Math.random()*420)}
   tick();
+  // dry leaves in wind
+  function rustle(){if(on&&lv.leaf>.05){var t=ctx.currentTime,src=ctx.createBufferSource();src.buffer=nb;var f=ctx.createBiquadFilter();f.type='bandpass';f.frequency.value=2200+Math.random()*1600;f.Q.value=.8;var g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.14*lv.leaf,t+.3);g.gain.exponentialRampToValueAtTime(.001,t+1.1);src.connect(f);f.connect(g);g.connect(master);src.start(t);src.stop(t+1.2)}setTimeout(rustle,850+Math.random()*1700)}
+  rustle();
   A={
-   update:function(h,dark){
-    var night=dark>.3;
-    lv.rain=rainAmt?1:0;lv.wind=rainAmt?.35:(night?.25:.5);lv.cr=(!rainAmt&&night)?1:0;lv.bird=(!rainAmt&&!night&&dark<.05)?1:0;
+   update:function(h,dark,sn,rainAmt){
+    var night=dark>.32,dawn=(h>=4.6&&h<7.6);
+    lv.rain=rainAmt?1:0;
+    lv.wind=rainAmt?.42:(sn==='autumn'?.62:sn==='winter'?.3:(night?.26:.22));
+    lv.cr=(!rainAmt&&night)?1:0;
+    lv.bird=(!rainAmt&&sn==='spring'&&!night)?1:(!rainAmt&&dawn&&dark<.4?.65:0);
+    lv.cic=(!rainAmt&&sn==='summer'&&dark<.12)?1:0;
+    lv.leaf=(!rainAmt&&sn==='autumn')?1:0;
     var t=ctx.currentTime;
-    rain.gain.setTargetAtTime(lv.rain*.5,t,.6);wind.gain.setTargetAtTime(lv.wind*.35,t,.8);cr.gain.setTargetAtTime(lv.cr*.05,t,1);bird.gain.setTargetAtTime(lv.bird*.14,t,.3);
+    rain.gain.setTargetAtTime(lv.rain*.5,t,.7);
+    wind.gain.setTargetAtTime(lv.wind*.32,t,.9);
+    cr.gain.setTargetAtTime(lv.cr*.045,t,1.1);
+    bird.gain.setTargetAtTime(lv.bird*.13,t,.4);
+    cic.gain.setTargetAtTime(lv.cic*.05,t,1.4);
    },
    thunder:function(){if(!on)return;var t=ctx.currentTime,s=ctx.createBufferSource();s.buffer=nb;var f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=140;var g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.9,t+.4);g.gain.exponentialRampToValueAtTime(.001,t+4);s.connect(f);f.connect(g);g.connect(master);s.start(t);s.stop(t+4.2)},
    open:function(){if(!on)return;var t=ctx.currentTime;[0,.09,.17].forEach(function(d,i){var o=ctx.createOscillator(),g=ctx.createGain();o.type='square';o.frequency.value=1100+i*140;g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(.05,t+d+.005);g.gain.exponentialRampToValueAtTime(.0001,t+d+.04);o.connect(g);g.connect(master);o.start(t+d);o.stop(t+d+.05)});var o2=ctx.createOscillator(),g2=ctx.createGain();o2.frequency.setValueAtTime(200,t+.2);o2.frequency.exponentialRampToValueAtTime(900,t+.7);g2.gain.setValueAtTime(.0001,t+.2);g2.gain.linearRampToValueAtTime(.05,t+.4);g2.gain.exponentialRampToValueAtTime(.0001,t+.8);o2.connect(g2);g2.connect(master);o2.start(t+.2);o2.stop(t+.85)},
@@ -606,10 +730,11 @@ footer{text-align:center;padding:0 0 40px;font-family:var(--hand);font-size:1.4r
   };
   window.__audio=A;
  }
+ function audioSync(){if(!window.__audio)return;var sn=seasonOf(curM);__audio.update(curH,sky(curH).d,sn,rainOverride===null?sn==='winter':rainOverride)}
  function setOn(v,fromUser){
   on=v;btn.setAttribute('aria-pressed',v);btn.setAttribute('aria-label',v?'Turn ambient sound off':'Turn ambient sound on');txt.textContent=v?'Sound on':'Sound off';
   $('wave').style.display=v?'':'none';
-  if(v){if(!ctx)build();if(!ctx)return;ctx.resume();A.update(cur,sky(cur).d);A.master.gain.cancelScheduledValues(0);A.master.gain.setTargetAtTime(1,ctx.currentTime,.9)}
+  if(v){if(!ctx)build();if(!ctx)return;ctx.resume();audioSync();A.master.gain.cancelScheduledValues(0);A.master.gain.setTargetAtTime(1,ctx.currentTime,.9)}
   else if(A){A.master.gain.setTargetAtTime(0,ctx.currentTime,.25)}
   if(fromUser){try{localStorage.setItem('naser-muted',v?'0':'1')}catch(e){}}
  }
